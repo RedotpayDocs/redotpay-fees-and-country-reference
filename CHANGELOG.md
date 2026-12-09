@@ -1,0 +1,15 @@
+# Changelog
+
+## [2026.12.09] - 2026-12-09
+
+### Added
+
+- Initial public reference release materials aligned with the [fee tables](https://docs-redotpay.com/fees/), including a machine-readable fee dataset, seven-country matrix, funding and troubleshooting checklists, and a zero-dependency Node.js estimator.
+- Recorded the publisher's December 9 in-app usability checks for `cardv`, `cardp`, `9g8dp` and the [registration invitation (affiliate link)](https://url.hk/i/en/9g8dp).
+
+## [Baseline] - 2026-12-02 / 2026-12-03
+
+### Recorded
+
+- December 2 Asia checkout observations showed $10 → $8 for eligible virtual issuance and $100 → $80 for eligible physical issuance, before shipping.
+- The full official Help Center policy review dates to December 2. The signup reward, issuance restrictions, delivery restrictions and deposit networks were individually rechecked on December 3.

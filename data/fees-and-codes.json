@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0.0",
+  "canonicalSource": "https://docs-redotpay.com/codes.json",
+  "referenceHub": "https://docs-redotpay.com/",
+  "disclaimer": "Independent, unofficial reference. Not affiliated with RedotPay Ltd. Publisher-observed checkout prices can vary by account, country and future offer. Confirm the discounted checkout total before authorizing any non-refundable payment.",
+  "verification": {
+    "appVerifiedAt": "2026-12-09",
+    "checkoutPriceTestedAt": "2026-12-02",
+    "checkoutPriceTestRegion": "Asia",
+    "officialCheckedAt": "2026-12-02",
+    "officialRechecks": {
+      "signupReward": "2026-12-03",
+      "issuanceRestrictions": "2026-12-03",
+      "deliveryRestrictions": "2026-12-03",
+      "depositNetworks": "2026-12-03"
+    }
+  },
+  "offers": {
+    "registrationReferral": {
+      "code": "9g8dp",
+      "field": "Account Registration -> Referral Code",
+      "inviteUrl": "https://url.hk/i/en/9g8dp",
+      "affiliateDisclosure": "The invitation URL is an affiliate link.",
+      "rewardUsd": 5,
+      "validityDays": 30,
+      "usableForIssuance": false,
+      "note": "Optional sign-up referral only. Eligible $5 spending reward is usable after card activation, expires 30 days after receipt, and cannot pay card issuance."
+    },
+    "virtualCard": {
+      "code": "cardv",
+      "field": "Virtual Card Checkout -> Promo Code",
+      "standardPriceUsd": 10,
+      "discountedPriceUsd": 8,
+      "discountPercent": 20,
+      "savingsUsd": 2,
+      "ownerUrl": "https://docs-redotpay.com/promo-code/#virtual-card"
+    },
+    "physicalCard": {
+      "code": "cardp",
+      "field": "Physical Card Checkout -> Promo Code",
+      "standardPriceUsd": 100,
+      "discountedPriceUsd": 80,
+      "discountPercent": 20,
+      "savingsUsd": 20,
+      "shippingIncluded": false,
+      "ownerUrl": "https://docs-redotpay.com/promo-code/#physical-card"
+    },
+    "sendOffers": {
+      "code": null,
+      "field": "Official Send flow",
+      "usableForCardIssuance": false,
+      "note": "Official Send promos reduce eligible transfer fees only; they cannot discount card issuance."
+    }
+  },
+  "ongoingFees": {
+    "cardManagementMonthlyAnnual": "No standard charge published",
+    "cryptoConversionRate": 0.01,
+    "nonCardCurrencyFxRate": 0.012,
+    "atmWithdrawal": {
+      "hkdCardRate": 0.02,
+      "usdCardRateUnder10kMonthly": 0.02,
+      "usdCardMonthlyThresholdUsd": 10000,
+      "usdCardRateOver10kMonthly": 0.03,
+      "operatorFeeSeparate": true
+    },
+    "selectedMerchants": {
+      "rate": 0.015,
+      "minimumUsd": 0.5,
+      "monthlyWaivedCountPerCard": 3
+    }
+  },
+  "officialSources": {
+    "cardFees": "https://helpcenter.redotpay.com/en/articles/10339271-redotpay-card-fees-limits",
+    "issuanceFees": "https://helpcenter.redotpay.com/en/articles/10566200-are-there-any-fees-for-getting-a-card",
+    "annualFees": "https://helpcenter.redotpay.com/en/articles/10566233-are-there-any-fees-if-i-don-t-use-my-redotpay-card-for-a-month",
+    "atmFees": "https://helpcenter.redotpay.com/en/articles/10622095-can-i-withdraw-cash-from-an-atm-and-are-there-any-fees",
+    "merchantFees": "https://helpcenter.redotpay.com/en/articles/10339275-which-purchases-have-a-transaction-fee",
+    "signupReward": "https://helpcenter.redotpay.com/en/articles/10339297-how-do-i-use-my-5-usds-sign-up-reward",
+    "issuanceRestrictions": "https://helpcenter.redotpay.com/en/articles/14254838-card-issuance-restrictions",
+    "deliveryRestrictions": "https://helpcenter.redotpay.com/en/articles/14255319-card-delivery-restrictions",
+    "registrationRestrictions": "https://helpcenter.redotpay.com/en/articles/10339263-unsupported-countries-regions",
+    "accessRestrictions": "https://helpcenter.redotpay.com/en/articles/14252906-location-based-access-restrictions",
+    "sendOffers": "https://helpcenter.redotpay.com/en/articles/17693143-how-do-i-use-a-promo-code",
+    "depositNetworks": "https://helpcenter.redotpay.com/en/articles/10693364-supported-cryptocurrencies-networks-minimum-deposits"
+  }
+}

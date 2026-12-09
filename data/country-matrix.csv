@@ -1,0 +1,8 @@
+country,iso3,currency,registration_list_status,virtual_issuance_status,physical_delivery_status,local_regulatory_note,reference_url
+Algeria,DZA,DZD,Absent from published list,Absent from published list,Absent from published list,Law 25-10 restricts virtual-asset activities.,https://docs-redotpay.com/countries/algeria/
+Bangladesh,BGD,BDT,Absent from published list,Absent from published list,Absent from published list,Bangladesh Bank restricts virtual-asset transactions. bKash bars virtual currency merchant payments.,https://docs-redotpay.com/countries/bangladesh/
+Egypt,EGY,EGP,Absent from published list,Absent from published list,Restricted,The Central Bank of Egypt cites Law 194 of 2020 in its cryptocurrency warning.,https://docs-redotpay.com/countries/egypt/
+Pakistan,PAK,PKR,Absent from published list,Absent from published list,Absent from published list,Verify PKR/USDT provider licensing under PVARA and State Bank of Pakistan conditions.,https://docs-redotpay.com/countries/pakistan/
+Angola,AGO,AOA,Absent from published list,Absent from published list,Absent from published list,Verify available AOA and MULTICAIXA funding options directly in the app.,https://docs-redotpay.com/countries/angola/
+Tunisia,TUN,TND,Absent from published list,Absent from published list,Restricted,Check the Central Bank of Tunisia foreign exchange authorization rules.,https://docs-redotpay.com/countries/tunisia/
+India,IND,INR,Absent from published list,Restricted for Indian residents (virtual and physical cards),Restricted,RedotPay rejects Indian card billing addresses.,https://docs-redotpay.com/countries/india/
