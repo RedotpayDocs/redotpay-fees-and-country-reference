@@ -10,7 +10,7 @@
 | An offer in the Send flow | Send campaigns apply to eligible transfer fees. They cannot reduce card issuance. |
 | Matching code entered and full price still displayed | Review the account, residence, billing address and campaign conditions. Check the current offer in the app before committing funds. |
 
-The Asia checkout observations are from 2026-12-02. The publisher checked code usability on 2026-12-09. A price observed on one account can differ from the price available on another.
+On 2026-12-13, the publisher checked code usability in the app and observed the discounted checkout prices in Asia. A price observed on one account can differ from the price available on another.
 
 [Checkout troubleshooting](https://docs-redotpay.com/promo-code-not-working/) · [Checkout fields and evidence](https://docs-redotpay.com/promo-code/)
 

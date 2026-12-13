@@ -4,8 +4,8 @@
   "referenceHub": "https://docs-redotpay.com/",
   "disclaimer": "Independent, unofficial reference. Not affiliated with RedotPay Ltd. Publisher-observed checkout prices can vary by account, country and future offer. Confirm the discounted checkout total before authorizing any non-refundable payment.",
   "verification": {
-    "appVerifiedAt": "2026-12-09",
-    "checkoutPriceTestedAt": "2026-12-02",
+    "appVerifiedAt": "2026-12-13",
+    "checkoutPriceTestedAt": "2026-12-13",
     "checkoutPriceTestRegion": "Asia",
     "officialCheckedAt": "2026-12-02",
     "officialRechecks": {

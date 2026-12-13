@@ -16,15 +16,15 @@ All dollar amounts below are in USD or USD equivalent.
 | Official Send promos | Eligible transfer in the Send flow | Campaign-specific | Applies only to transfer fees |
 
 **Stop before paying** if the expected $8 virtual or $80 physical issuance price is missing.
-Review any delivery charge and confirm the displayed total before authorizing a non-refundable payment.
+Review any delivery charge and confirm the discounted checkout total before authorizing any non-refundable payment.
 
 The $5 spending reward becomes usable after card activation and expires 30 days after receipt.
 Budget for issuance separately. The reward cannot pay that fee.
 
 | Evidence date | What the publisher recorded |
 | --- | --- |
-| 2026-12-09 | In-app usability of the three codes and the registration invitation |
-| 2026-12-02 | Asia checkout prices for eligible virtual and physical card orders |
+| 2026-12-13 | In-app usability of the three codes and the registration invitation |
+| 2026-12-13 | Asia checkout prices for eligible virtual and physical card orders |
 | 2026-12-02 | Full review of official Help Center rules |
 | 2026-12-03 | Individual rechecks for the signup reward, issuance and delivery restrictions, and deposit networks |
 
@@ -64,10 +64,13 @@ Check the [country matrix](./data/country-matrix.csv) for separate registration,
 | [Egypt](https://docs-redotpay.com/countries/egypt/) | Unlisted | Unlisted | Restricted | The central bank cites Law 194 of 2020 in its cryptocurrency warning. |
 | [Pakistan](https://docs-redotpay.com/countries/pakistan/) | Unlisted | Unlisted | Unlisted | Verify provider licensing and State Bank conditions for PKR/USDT. |
 | [Angola](https://docs-redotpay.com/countries/angola/) | Unlisted | Unlisted | Unlisted | Verify AOA and MULTICAIXA funding options in the app. |
+| [Saudi Arabia](https://docs-redotpay.com/countries/saudi-arabia/) | Unlisted | Unlisted | Unlisted | Confirm Saudi billing address acceptance. Check National Address acceptance and shipping charges for physical delivery. Verify SAMA authorization for any SAR funding provider. |
 | [Tunisia](https://docs-redotpay.com/countries/tunisia/) | Unlisted | Unlisted | Restricted | Check foreign exchange authorization rules. |
 | [India](https://docs-redotpay.com/countries/india/) | Unlisted | Restricted for Indian residents, both virtual and physical | Restricted | RedotPay rejects Indian card billing addresses. |
 
 [Official issuance restrictions](https://helpcenter.redotpay.com/en/articles/14254838-card-issuance-restrictions) · [Official delivery restrictions](https://helpcenter.redotpay.com/en/articles/14255319-card-delivery-restrictions)
+
+The Saudi Arabia guide records its restriction-list and local-source review on 2026-12-11. [SPL National Address](https://splonline.com.sa/en/national-address-1/) · [Saudi Central Bank guidance on provider authorization](https://sama.gov.sa/en-US/Supervision/Pages/unlicensed_activities.aspx)
 
 ## Local Fee Estimator CLI
 
@@ -113,7 +116,7 @@ The total adds issuance and modeled fees. Shipping, funding costs, operator char
 | File | Use |
 | --- | --- |
 | [Fee and code dataset](./data/fees-and-codes.json) | Prices, rates, field names, evidence dates and official sources |
-| [Country matrix](./data/country-matrix.csv) | Compare list status and local constraints across seven markets |
+| [Country matrix](./data/country-matrix.csv) | Compare list status and local constraints across eight markets |
 | [Fee estimator](./scripts/estimate-fee.mjs) | Calculate issuance and transaction fees offline |
 | [Funding checklist](./docs/funding-checklist.md) | Check transfers, wallets and subscription billing |
 | [Promo troubleshooting](./docs/promo-troubleshooting.md) | Diagnose a full-price checkout or a reward-field mix-up |

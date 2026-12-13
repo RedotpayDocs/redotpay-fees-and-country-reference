@@ -1,5 +1,10 @@
 # Changelog
 
+## [2026.12.14] - 2026-12-14
+
+- Synced the December 13 in-app usability checks for the three codes and the registration invitation. Asia checkout tests showed $10 → $8 with `cardv` and $100 → $80 with `cardp` for eligible orders, before shipping.
+- Added [Saudi Arabia](https://docs-redotpay.com/countries/saudi-arabia/) to the country matrix and README, including National Address, shipping charges and provider authorization checks.
+
 ## [2026.12.09] - 2026-12-09
 
 ### Added
