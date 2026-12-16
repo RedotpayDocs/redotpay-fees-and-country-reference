@@ -1,5 +1,13 @@
 # Changelog
 
+## [v2026.12.16] - 2026-12-16
+
+- Expanded the country CSV from 8 to 18 markets, including four with restrictions on both card issuance and delivery.
+- Added the [merchant and tool index](./docs/merchants-and-tools.md) covering 30 merchants, 10 comparisons, 4 interactive tools and 7 localized hubs.
+- Updated the JSON schema to 1.1.0 with tool links, guide hubs and illustrative USDT fees. All recorded verification dates remain unchanged.
+- Added offline `--country` lookup, `--usdt-budget` deposit estimates and `--prior-atm-usd` for monthly ATM tiers.
+- Added a zero-dependency repository test suite and GitHub Actions checks for pushes to main and pull requests.
+
 ## [2026.12.14] - 2026-12-14
 
 - Synced the December 13 in-app usability checks for the three codes and the registration invitation. Asia checkout tests showed $10 → $8 with `cardv` and $100 → $80 with `cardp` for eligible orders, before shipping.

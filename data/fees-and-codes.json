@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "canonicalSource": "https://docs-redotpay.com/codes.json",
   "referenceHub": "https://docs-redotpay.com/",
   "disclaimer": "Independent, unofficial reference. Not affiliated with RedotPay Ltd. Publisher-observed checkout prices can vary by account, country and future offer. Confirm the discounted checkout total before authorizing any non-refundable payment.",
@@ -82,5 +82,42 @@
     "accessRestrictions": "https://helpcenter.redotpay.com/en/articles/14252906-location-based-access-restrictions",
     "sendOffers": "https://helpcenter.redotpay.com/en/articles/17693143-how-do-i-use-a-promo-code",
     "depositNetworks": "https://helpcenter.redotpay.com/en/articles/10693364-supported-cryptocurrencies-networks-minimum-deposits"
+  },
+  "tools": {
+    "index": "https://docs-redotpay.com/tools/",
+    "feeCalculator": "https://docs-redotpay.com/tools/fee-calculator/",
+    "usdtDepositCalculator": "https://docs-redotpay.com/tools/usdt-deposit-calculator/",
+    "countryChecker": "https://docs-redotpay.com/tools/country-checker/",
+    "promoCodeDebugger": "https://docs-redotpay.com/tools/promo-code-debugger/"
+  },
+  "hubs": {
+    "merchants": {
+      "url": "https://docs-redotpay.com/works-with/",
+      "count": 30
+    },
+    "comparisons": {
+      "url": "https://docs-redotpay.com/compare/",
+      "count": 10
+    },
+    "localizedPromo": {
+      "fr": "https://docs-redotpay.com/fr/promo-code/",
+      "ar": "https://docs-redotpay.com/ar/promo-code/",
+      "es": "https://docs-redotpay.com/es/promo-code/",
+      "bn": "https://docs-redotpay.com/bn/promo-code/",
+      "ur": "https://docs-redotpay.com/ur/promo-code/",
+      "pt": "https://docs-redotpay.com/pt/promo-code/",
+      "tr": "https://docs-redotpay.com/tr/promo-code/"
+    }
+  },
+  "usdtNetworkDefaults": {
+    "illustrativeSenderFeesUsdt": [
+      0.1,
+      0.5,
+      1,
+      1.5
+    ],
+    "senderFeeUsdt": 1,
+    "minDepositUsdt": 0,
+    "note": "Illustrative presets only. No network has a fixed fee here. Verify the live exchange withdrawal fee and the minimum credited deposit for the same network in RedotPay before withdrawing. Zero means no minimum entered."
   }
 }

@@ -16,7 +16,7 @@ All dollar amounts below are in USD or USD equivalent.
 | Official Send promos | Eligible transfer in the Send flow | Campaign-specific | Applies only to transfer fees |
 
 **Stop before paying** if the expected $8 virtual or $80 physical issuance price is missing.
-Review any delivery charge and confirm the discounted checkout total before authorizing any non-refundable payment.
+Review any delivery charge. Confirm the discounted total before authorizing any non-refundable payment.
 
 The $5 spending reward becomes usable after card activation and expires 30 days after receipt.
 Budget for issuance separately. The reward cannot pay that fee.
@@ -66,7 +66,17 @@ Check the [country matrix](./data/country-matrix.csv) for separate registration,
 | [Angola](https://docs-redotpay.com/countries/angola/) | Unlisted | Unlisted | Unlisted | Verify AOA and MULTICAIXA funding options in the app. |
 | [Saudi Arabia](https://docs-redotpay.com/countries/saudi-arabia/) | Unlisted | Unlisted | Unlisted | Confirm Saudi billing address acceptance. Check National Address acceptance and shipping charges for physical delivery. Verify SAMA authorization for any SAR funding provider. |
 | [Tunisia](https://docs-redotpay.com/countries/tunisia/) | Unlisted | Unlisted | Restricted | Check foreign exchange authorization rules. |
-| [India](https://docs-redotpay.com/countries/india/) | Unlisted | Restricted for Indian residents, both virtual and physical | Restricted | RedotPay rejects Indian card billing addresses. |
+| [United Arab Emirates](https://docs-redotpay.com/countries/uae/) | Unlisted | Unlisted | Unlisted | Check the provider’s licensed activity and the applicable VARA or CBUAE rules. |
+| [Brazil](https://docs-redotpay.com/countries/brazil/) | Unlisted | Unlisted | Unlisted | Confirm the Pix beneficiary and provider authorization. |
+| [Argentina](https://docs-redotpay.com/countries/argentina/) | Unlisted | Unlisted | Unlisted | Check CNV registration and bank transfer conditions. |
+| [Colombia](https://docs-redotpay.com/countries/colombia/) | Unlisted | Unlisted | Unlisted | Verify provider supervision and bank terms. |
+| [Mexico](https://docs-redotpay.com/countries/mexico/) | Unlisted | Unlisted | Unlisted | Check applicable Banxico rules and address details. |
+| [Madagascar](https://docs-redotpay.com/countries/madagascar/) | Unlisted | Unlisted | Unlisted | Compare net MGA costs and confirm mobile-money support. |
+| [Mozambique](https://docs-redotpay.com/countries/mozambique/) | Unlisted | Unlisted | Unlisted | Check the full MZN quote and mobile wallet terms. |
+| [India](https://docs-redotpay.com/countries/india/) | Unlisted | Restricted | Restricted | Both card types are barred for Indian residents. Indian billing addresses are ineligible. |
+| [Morocco](https://docs-redotpay.com/countries/morocco/) | Unlisted | Restricted | Restricted | Both card types and Moroccan billing addresses are restricted. See the Office des Changes warning. |
+| [Venezuela](https://docs-redotpay.com/countries/venezuela/) | Restricted | Restricted | Restricted | Registration restrictions cover citizens, app access restrictions cover people in Venezuela, and both card types and local billing addresses are restricted. |
+| [Turkey](https://docs-redotpay.com/countries/turkey/) | Unlisted | Restricted | Restricted | Turkish residents and billing addresses are ineligible for both cards. CBRT rules prohibit cryptoasset payments. |
 
 [Official issuance restrictions](https://helpcenter.redotpay.com/en/articles/14254838-card-issuance-restrictions) · [Official delivery restrictions](https://helpcenter.redotpay.com/en/articles/14255319-card-delivery-restrictions)
 
@@ -74,8 +84,24 @@ The Saudi Arabia guide records its restriction-list and local-source review on 2
 
 ## Local Fee Estimator CLI
 
-Run with Node.js 18 or later from the repository root. The script reads the checked-in JSON dataset and requires no installation.
+Run with Node.js 18 or later from the repository root. The script reads the checked-in JSON and CSV files and requires no installation.
 Use `--help` for all options or `--json` for structured output.
+
+Look up a full country name or ISO3 code, ignoring case. A true `promoEligible` means only that the issuance list omits the market. Check the actual account and local rules. Restricted markets return no codes or links. Delivery restrictions suppress the physical code.
+
+```sh
+node scripts/estimate-fee.mjs --country "United Arab Emirates"
+node scripts/estimate-fee.mjs --country EGY --json
+```
+
+Budget for a net deposit assuming 1 USDT per USD. The sender deducts its fee from the withdrawal. Add that fee to the larger of the target and the minimum credited deposit.
+
+```sh
+node scripts/estimate-fee.mjs --usdt-budget 28 --sender-fee 1
+node scripts/estimate-fee.mjs --usdt-budget 28 --sender-fee 1 --min-deposit 30 --json
+```
+
+The first example recommends withdrawing 29 USDT for 28 net. The second requires 31 USDT for 30 net. The default sender fee is an illustrative 1 USDT. The minimum defaults to zero until supplied. Verify both live values for the same network before withdrawing.
 
 Estimate one crypto-funded purchase in a currency different from the card currency.
 
@@ -108,15 +134,19 @@ Issuance + transaction fees $104.00
 ```
 
 Use `--selected-merchant` only for a purchase subject to the surcharge after the three monthly waivers.
+For a USD card, pass previous withdrawals this month with `--prior-atm-usd` to apply the correct tier.
 For an HKD card, enter the cash amount in USD equivalent and choose `--card-currency HKD`.
 The total adds issuance and modeled fees. Shipping, funding costs, operator charges, purchase principal and cash withdrawn are excluded.
+
+Run `node scripts/test-repo.mjs` to check the datasets, CLI behavior and repository contents offline.
 
 ## Repository Contents & Full Documentation Links
 
 | File | Use |
 | --- | --- |
 | [Fee and code dataset](./data/fees-and-codes.json) | Prices, rates, field names, evidence dates and official sources |
-| [Country matrix](./data/country-matrix.csv) | Compare list status and local constraints across eight markets |
+| [Country matrix](./data/country-matrix.csv) | Compare list status and local constraints across 18 markets |
+| [Merchant and tool index](./docs/merchants-and-tools.md) | 30 merchant guides, 10 comparisons, 4 web tools and 7 localized hubs |
 | [Fee estimator](./scripts/estimate-fee.mjs) | Calculate issuance and transaction fees offline |
 | [Funding checklist](./docs/funding-checklist.md) | Check transfers, wallets and subscription billing |
 | [Promo troubleshooting](./docs/promo-troubleshooting.md) | Diagnose a full-price checkout or a reward-field mix-up |
